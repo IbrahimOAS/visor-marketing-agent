@@ -1,0 +1,19 @@
+{
+  "name": "visor-marketing-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "daily": "node src/index.js daily",
+    "weekly": "node src/index.js weekly",
+    "ads": "node src/index.js ads",
+    "analytics": "node src/index.js analytics",
+    "campaign": "node src/index.js campaign",
+    "bootstrap": "node src/index.js bootstrap",
+    "flow": "node src/index.js flow",
+    "check": "node src/index.js check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
